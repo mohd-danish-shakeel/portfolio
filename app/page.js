@@ -3,7 +3,7 @@ import { getAllProjects, getAllServices } from '@/lib/content';
 import Testimonials from '@/components/Testimonials';
 
 export const metadata = {
-  title: 'Home - AI Solutions & Consulting Portfolio',
+  title: 'AI Solutions & Consulting',
   description: 'AI Solutions Architect & Strategy Consultant - Helping leaders turn AI into ROI',
 };
 

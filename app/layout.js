@@ -3,20 +3,18 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: 'AI Solutions & Consulting Portfolio',
-  description: 'Expert AI architecture, consulting, and strategic guidance for businesses.',
+  title: 'DS',
+  description: 'AI Solutions Architect & Strategy Consultant helping leaders turn AI into ROI.',
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+    apple: '/favicon-64.png',
+  },
   openGraph: {
-    title: 'AI Solutions & Consulting Portfolio',
-    description: 'Expert AI architecture, consulting, and strategic guidance for businesses.',
-    url: 'https://yourportfolio.com',
-    siteName: 'AI Solutions Portfolio',
-    images: [
-      {
-        url: 'https://yourportfolio.com/og-image.jpg',
-        width: 1200,
-        height: 630,
-      },
-    ],
+    title: 'Danish Shakil — AI Solutions Architect',
+    description: 'AI Solutions Architect & Strategy Consultant helping leaders turn AI into ROI.',
+    url: 'https://danishakil.com',
+    siteName: 'Danish Shakil',
     locale: 'en_US',
     type: 'website',
   },
@@ -27,8 +25,9 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <link rel="icon" href="/favicon.ico" />
+        <meta name="theme-color" content="#0f172a" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="alternate icon" href="/favicon-64.png" />
       </head>
       <body className="bg-white text-black">
         <Header />
